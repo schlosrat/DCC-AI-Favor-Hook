@@ -1,0 +1,30 @@
+{
+  "id": "dcc-ai-favor-hook",
+  "title": "DCC Achievement AI Favor Auto-Award",
+  "description": "Automatically awards AI Favor to Crawlers when an Achievement granting AI Favor is added to their sheet.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "schlosrat"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dungeon-crawler-carl",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": ["main.js"],
+  "url": "https://github.com/schlosrat/dcc-ai-favor-hook",
+  "manifest": "https://github.com/schlosrat/dcc-ai-favor-hook/releases/latest/download/module.json",
+  "download": "https://github.com/schlosrat/dcc-ai-favor-hook/releases/download/v1.0.0/dcc-ai-favor-hook.zip"
+}
