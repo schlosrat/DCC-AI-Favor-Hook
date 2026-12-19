@@ -1,0 +1,29 @@
+name: Release Foundry Module
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify module.json exists at root
+        run: test -f module.json
+
+      - name: Create flat module zip
+        run: zip -r dcc-ai-favor-hook.zip module.json main.js README.md LICENSE
+
+      - name: Create or update GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dcc-ai-favor-hook.zip
+            module.json
