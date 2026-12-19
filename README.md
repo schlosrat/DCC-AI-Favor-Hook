@@ -4,7 +4,7 @@ A Foundry VTT v14 module for the **Dungeon Crawler Carl** (`dungeon-crawler-carl
 
 ## Features
 
-* Automatic `system.aiFavor` updates when an `achievement` item is added to a `pc` (Crawler) actor
+* Automatic **AI Favor** updates when an `Achievement` item is added to a `pc` (Crawler) actor
 * Chat log announcement showing the previous and updated AI Favor totals
 * Multiple ways to specify the bonus
 
